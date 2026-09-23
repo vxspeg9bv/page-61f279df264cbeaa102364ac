@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a8669c9ad49196f926130da0",
+  "owner": "vxspeg9bv",
+  "repo": "page-61f279df264cbeaa102364ac",
+  "title": "微橙云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "61f279df264cbeaa102364ac",
+      "a": "微橙云",
+      "b": "2027官方最新地址导航",
+      "entity": "微橙云",
+      "brand": "微橙云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3bff1d9579ade216cbfe5187f78ba1b2c35e482c455676ed979967bbd1a02f55",
+      "content": {
+        "primary_entity": "微橙云",
+        "keyword1": "微橙云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，微橙云提供基础版、旗舰版与团队版三档海外加速订阅，月付分别约为 ¥15、¥35 和 ¥85，按年付对应 ¥150、¥350 与 ¥850。流量从每月 100GB 到 1000GB，可同时在线设备从 3 台到 20 台，旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_HERO_SUBTITLE": "按设备与流量选对加速套餐",
+          "AI_HERO_INTRO": "微橙云面向有多设备联网需求的用户，提供基础版、旗舰版和团队版三档订阅。流量、设备数和线路类型逐档提升，选择时先看日常同时在线的设备数量与每月大致流量，再决定订阅周期。",
+          "AI_VISUAL_TITLE": "微橙云订阅快速对比",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "流量 100GB 至 1000GB",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏专线",
+          "AI_FEATURES_TITLE": "特点概览",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度判断哪一档更贴合日常使用。",
+          "AI_FEATURE_TITLE_1": "套餐按需求分档",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合轻度浏览，旗舰版 300GB 兼顾流媒体与游戏，团队版 1000GB 面向多人共享。",
+          "AI_FEATURE_TITLE_2": "设备数量逐档开放",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版可达 20 台，按家中或团队常用设备数选择。",
+          "AI_FEATURE_TITLE_3": "年付可降低月均支出",
+          "AI_FEATURE_TEXT_3": "三档均提供按年付价格，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "对比月付与年付价格、流量上限和同时在线设备数，确认档位后再挑选订阅周期。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，分别查看订阅导入方式与连接设置，同一账号可在支持范围内按设备数量使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "把套餐档位、设备数量与订阅周期对应起来，再进入客户端配置环节。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量估算，在基础版、旗舰版与团队版中选定一档。",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统是否在客户端支持范围内，并留意同时在线设备数上限。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按所选客户端的使用文档导入订阅信息，完成线路选择后即可连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对档位再订阅",
+          "AI_CLOSING_TEXT": "先确定设备数量与每月流量，再从基础版、旗舰版、团队版中选择适合的一档，按需选择月付或年付。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "微橙云套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "可以。在账户有效期内通常支持升级到更高档套餐，具体补差价规则和操作流程请参考购买页说明或联系客服。",
+          "AI_FAQ_QUESTION_2": "一个账号最多能在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。超出限制可能导致连接失败，建议按需选择套餐。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付相当于支付10个月费用，享受12个月服务。基础版年付150元，旗舰版350元，团队版850元，比按月支付更划算。",
+          "AI_FAQ_QUESTION_4": "旗舰版的流媒体解锁支持哪些平台？",
+          "AI_FAQ_ANSWER_4": "旗舰版宣称全节点原生流媒体解锁，通常覆盖主流视频平台。实际解锁效果可能因平台策略调整而变化，建议以当前测试为准。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "购买后获取订阅链接，在所选客户端中通过导入功能添加该链接即可。不同客户端操作路径略有差异，具体请查阅客户端文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bfdzdz.com",
+    "host": "bfdzdz.com"
+  },
+  "file_hashes": {
+    "index.html": "8615ad0efbcffc4a5976eb9189e93eda56bcc9b4706a73fc01e80f59ee34bd18",
+    "sitemap.xml": "e3c5a4e2244f25b3ffa9e25c1064d2988f8b47bf266a183b6d5d5a1efbdf6302",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ef891a5838246195aeec2b5ca446bb2fc9a2c5558498766eb8a0e057d09b7277",
+    "robots.txt": "0c32e49af2769853d0b6f0aa0f15d94cbcf237d42e9430e7d56f32af019c2107",
+    "48681fb33a700f83aa0eec65285c858b.txt": "3eaaaf135564f0c08ca75abf1b267b9cafdf62c5d307efc7aefd9541566d7a42"
+  },
+  "revision": "906c9091c266b2960832a3afdb175f8b6b8acce03047928b3749a1c2f4bf0520"
+}
